@@ -1,0 +1,10 @@
+{
+  "wireMagic": "pb3",
+  "events": [
+    {"tStartMs": 0, "dDurationMs": 2500, "segs": [{"utf8": "hello there"}]},
+    {"tStartMs": 800, "dDurationMs": 2600, "segs": [{"utf8": "there friend"}]},
+    {"tStartMs": 900, "dDurationMs": 2400, "segs": [{"utf8": "there friend today"}]},
+    {"tStartMs": 5000, "dDurationMs": 1800, "segs": [{"utf8": "да, да"}]},
+    {"tStartMs": 8000, "dDurationMs": 1500, "segs": [{"utf8": "a &amp; b <i>ok</i>"}]}
+  ]
+}

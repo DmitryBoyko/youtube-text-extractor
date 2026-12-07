@@ -1,0 +1,19 @@
+[project]
+name = "youtube-text-extractor"
+version = "1.0.0"
+description = "YouTube Text Extractor for Windows"
+requires-python = ">=3.12"
+dependencies = [
+    "faster-whisper>=1.1.0",
+    "av>=11,<16",
+]
+
+[project.scripts]
+yte = "yte.__main__:main"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
